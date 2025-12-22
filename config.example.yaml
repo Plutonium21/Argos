@@ -1,0 +1,18 @@
+login:
+  username: "your_username"
+  password: "your_password"
+
+polling:
+  interval_minutes: 15
+
+email:
+  smtp_server: "smtp.gmail.com"
+  smtp_port: 587
+  sender_email: "your_email@gmail.com"
+  sender_password: "your_app_password"
+  recipients:
+    - "example@email.com"
+
+behavior:
+  min_action_delay_sec: 2
+  max_action_delay_sec: 5
